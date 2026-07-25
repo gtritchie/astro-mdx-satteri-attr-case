@@ -5,6 +5,8 @@ names in `.md` and `.mdx`**. The `.mdx` output keeps React-cased names
 (`strokeWidth`, `clipPath`, …), which are not valid HTML/SVG and are ignored by
 browsers.
 
+Filed as [withastro/astro#17512](https://github.com/withastro/astro/issues/17512).
+
 ## Versions
 
 Pinned exactly, so the reproduction does not drift as upstream releases:
